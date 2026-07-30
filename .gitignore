@@ -1,0 +1,33 @@
+# Terraform local and generated files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform plan files
+*.tfplan
+*tfplan*
+
+# Variable files that often contain secrets
+*.tfvars
+*.tfvars.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local state locks
+.terraform.tfstate.lock.info
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
