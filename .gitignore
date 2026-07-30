@@ -8,6 +8,7 @@ crash.*.log
 # Terraform plan files
 *.tfplan
 *tfplan*
+plan-*.log
 
 # Variable files that often contain secrets
 *.tfvars
